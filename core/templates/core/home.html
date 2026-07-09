@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+
+{% block title %}Module 0 Complete | HR Management System{% endblock %}
+
+{% block content %}
+<section class="hero-section">
+    <div class="card">
+        <span class="badge badge-info">Foundation ready</span>
+        <h2>HR Management System & Analytics Dashboard</h2>
+        <p class="muted">
+            Module 0 prepares the clean Django project foundation: configuration,
+            templates, static files, media settings, and a simple home route.
+        </p>
+        <div class="button-row">
+            <a class="btn btn-primary" href="/admin/">Open Admin</a>
+            <a class="btn btn-secondary" href="https://docs.djangoproject.com/" target="_blank" rel="noreferrer">Django Docs</a>
+        </div>
+    </div>
+
+    <div class="grid two-column">
+        <article class="card">
+            <h2>Included Now</h2>
+            <ul class="check-list">
+                <li>SQLite development database</li>
+                <li>Root templates directory</li>
+                <li>Static CSS and JavaScript folders</li>
+                <li>Media upload configuration</li>
+                <li>Reusable enterprise theme tokens</li>
+            </ul>
+        </article>
+
+        <article class="card empty-state">
+            <h2>Next Module</h2>
+            <p>
+                Module 1 will add Django authentication, role foundations, and the
+                base layout rules for Admin, HR, Manager, and Employee users.
+            </p>
+        </article>
+    </div>
+</section>
+{% endblock %}
